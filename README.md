@@ -10,7 +10,7 @@ The official **Visual Studio Code extension** for **[Poly](https://github.com/Ri
 
 ![Poly VS Code Extension Demo](media/demo.gif)
 
-### Hard Benchmarks: Before vs After
+## ⚖️ Comparison: Hard Benchmarks & Before vs After
 
 | Monorepo IDE Task | Switching Between `npm`, `pip`, `cargo`, `go` | With `Poly for VS Code` | Productivity Gain |
 | :--- | :---: | :---: | :---: |
@@ -20,6 +20,12 @@ The official **Visual Studio Code extension** for **[Poly](https://github.com/Ri
 
 
 ---
+
+## 🚀 Quickstart
+
+1. Install `ritualdev-lab.vscode-poly` from Open VSX or VS Code Marketplace.
+2. Open any folder containing `package.json`, `pyproject.toml`, `Cargo.toml`, `go.mod`, or `poly.toml`.
+3. Click the **Poly** Activity Bar icon to inspect dependencies, run `Poly: Audit Security Vulnerabilities (OSV)`, or `Poly: Add Dependency (PURL)`.
 
 ## Features
 
@@ -62,7 +68,7 @@ Right-click inside `poly.toml`, `package.json`, `pyproject.toml`, `Cargo.toml`, 
 | Verify `poly.lock` Integrity | `Ctrl+Alt+P V` | `Cmd+Alt+P V` |
 | Install & Sync Dependencies | `Ctrl+Alt+P I` | `Cmd+Alt+P I` |
 
-## Extension Settings
+## ⚙️ Configuration & Extension Settings
 
 This extension contributes the following settings:
 
