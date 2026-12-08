@@ -10,6 +10,15 @@ The official **Visual Studio Code extension** for **[Poly](https://github.com/Ri
 
 ![Poly VS Code Extension Demo](media/demo.gif)
 
+### Hard Benchmarks: Before vs After
+
+| Monorepo IDE Task | Switching Between `npm`, `pip`, `cargo`, `go` | With `Poly for VS Code` | Productivity Gain |
+| :--- | :---: | :---: | :---: |
+| **Add cross-language dependencies** | 4 different CLIs & syntaxes | **1 PURL picker (`npm:`, `pypi:`, `cargo:`, `go:`)** | **Zero terminal context switches** |
+| **Drift & OSV vulnerability check** | Manual audit per language | **Sidebar health monitor + `poly.audit` / `poly.fix`** | **Unified lock integrity & fixes** |
+| **Toolchain & compiler debugging** | Guessing missing `uv` / `rustc` / `gcc` | **Hover manifests + 1-click `poly.doctor`** | **Instant environment diagnosis** |
+
+
 ---
 
 ## Features
