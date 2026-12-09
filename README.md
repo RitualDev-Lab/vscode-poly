@@ -23,6 +23,18 @@ The official **Visual Studio Code extension** for **[Poly](https://github.com/Ri
 
 ## 🚀 Quickstart
 
+- **Supported Editors & Runtimes:** VS Code `^1.85+`, Cursor, and Windsurf on Linux, macOS, and Windows (`Node.js >= 20` / Poly CLI).
+- **Install Extension vs Zero-Install CLI:**
+
+```bash
+# Install extension (Open VSX / VS Code Marketplace) & run workspace diagnostics:
+code --install-extension ritualdev-lab.vscode-poly
+npx -y @ritualdev-lab/poly doctor
+# Expected output: ✓ Poly v0.7.2 | Detected ecosystems: node, python | OSV & poly.lock ready
+```
+
+**Minimal Config (`poly.toml` or VS Code `settings.json`):** `ecosystems = ["npm", "pypi"]` / `"poly.auditOnSave": true`.
+
 1. Install `ritualdev-lab.vscode-poly` from Open VSX or VS Code Marketplace.
 2. Open any folder containing `package.json`, `pyproject.toml`, `Cargo.toml`, `go.mod`, or `poly.toml`.
 3. Click the **Poly** Activity Bar icon to inspect dependencies, run `Poly: Audit Security Vulnerabilities (OSV)`, or `Poly: Add Dependency (PURL)`.
