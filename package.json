@@ -233,7 +233,7 @@
     "package": "vsce package --no-dependencies"
   },
   "devDependencies": {
-    "@biomejs/biome": "^1.9.4",
+    "@biomejs/biome": "^2.6.10",
     "@types/node": "^20.17.6",
     "@types/vscode": "^1.85.0",
     "@vscode/vsce": "^4.1.1",
