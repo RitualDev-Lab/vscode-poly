@@ -21,11 +21,7 @@
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": [
-    "Programming Languages",
-    "Linters",
-    "Other"
-  ],
+  "categories": ["Programming Languages", "Linters", "Other"],
   "keywords": [
     "poly",
     "monorepo",
@@ -242,6 +238,6 @@
     "typescript": "^5.6.3"
   },
   "overrides": {
-    "minimatch": "^11.0.8"
+    "minimatch": ">=11.0.10"
   }
 }
